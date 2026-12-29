@@ -9568,7 +9568,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "jcos_nq_client",
+    name: "jcos_nq_client-v1",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -9576,7 +9576,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/jcos_nq_client.so",
+                "proprietary/vendor/lib64/jcos_nq_client-v1.so",
             ],
             shared_libs: [
                 "libbase",
@@ -22420,7 +22420,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "ls_nq_client",
+    name: "ls_nq_client-v1",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -22428,7 +22428,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/ls_nq_client.so",
+                "proprietary/vendor/lib64/ls_nq_client-v1.so",
             ],
             shared_libs: [
                 "libbase",
@@ -22437,7 +22437,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libchrome",
                 "libhidlbase",
-                "se_nq_extn_client",
+                "se_nq_extn_client-v1",
                 "libc++",
                 "libc",
                 "libm",
@@ -22777,7 +22777,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "se_nq_extn_client",
+    name: "se_nq_extn_client-v1",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -22785,7 +22785,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/se_nq_extn_client.so",
+                "proprietary/vendor/lib64/se_nq_extn_client-v1.so",
             ],
             shared_libs: [
                 "libbase",
@@ -29630,9 +29630,9 @@ android_app_import {
 }
 
 android_app_import {
-    name: "com.qualcomm.qti.gpudrivers.taro.api31",
+    name: "com.qualcomm.qti.gpudrivers.taro.api32",
     owner: "xiaomi",
-    apk: "proprietary/vendor/app/com.qualcomm.qti.gpudrivers.taro.api31/com.qualcomm.qti.gpudrivers.taro.api31.apk",
+    apk: "proprietary/vendor/app/com.qualcomm.qti.gpudrivers.taro.api32/com.qualcomm.qti.gpudrivers.taro.api32.apk",
     certificate: "platform",
     dex_preopt: {
         enabled: false,
@@ -30003,9 +30003,9 @@ dex_import {
 }
 
 prebuilt_etc_xml {
-    name: "android.hardware.security.keymint-service-qti.xml",
+    name: "android.hardware.security.keymint-service-qti-rkp.xml",
     owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti-rkp.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -31226,9 +31226,9 @@ cc_prebuilt_binary {
                 "libbase",
                 "libutils",
                 "libhardware",
-                "se_nq_extn_client",
-                "ls_nq_client",
-                "jcos_nq_client",
+                "se_nq_extn_client-v1",
+                "ls_nq_client-v1",
+                "jcos_nq_client-v1",
                 "libhidlbase",
                 "android.hardware.secure_element@1.0",
                 "android.hardware.secure_element@1.1",
